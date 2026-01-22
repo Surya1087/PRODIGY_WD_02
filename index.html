@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Application</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+    
+    <div class="container">
+        <div class="card">
+            <div class="card-glow"></div>
+            <div class="header">
+                <h1>STOPWATCH</h1>
+                <div class="subtitle">Precision Timing</div>
+            </div>
+            
+            <div class="display-wrapper">
+                <div class="display">
+                    <div class="time-group">
+                        <span class="time-value" id="hours">00</span>
+                        <span class="time-label">HRS</span>
+                    </div>
+                    <span class="separator">:</span>
+                    <div class="time-group">
+                        <span class="time-value" id="minutes">00</span>
+                        <span class="time-label">MIN</span>
+                    </div>
+                    <span class="separator">:</span>
+                    <div class="time-group">
+                        <span class="time-value" id="seconds">00</span>
+                        <span class="time-label">SEC</span>
+                    </div>
+                    <span class="separator">:</span>
+                    <div class="time-group">
+                        <span class="time-value millisec" id="milliseconds">00</span>
+                        <span class="time-label">MS</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button id="startBtn" class="btn start">
+                    <span class="btn-icon">▶</span>
+                    <span class="btn-text">Start</span>
+                </button>
+                <button id="pauseBtn" class="btn pause" disabled>
+                    <span class="btn-icon">⏸</span>
+                    <span class="btn-text">Pause</span>
+                </button>
+                <button id="resetBtn" class="btn reset">
+                    <span class="btn-icon">⟲</span>
+                    <span class="btn-text">Reset</span>
+                </button>
+                <button id="lapBtn" class="btn lap" disabled>
+                    <span class="btn-icon">⏱</span>
+                    <span class="btn-text">Lap</span>
+                </button>
+            </div>
+            
+            <div class="laps-section">
+                <div class="laps-header" id="lapsHeader" style="display: none;">
+                    <h3>Lap Times</h3>
+                    <div class="laps-count" id="lapsCount">0 Laps</div>
+                </div>
+                <div class="laps" id="laps"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
